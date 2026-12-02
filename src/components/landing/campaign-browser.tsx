@@ -85,9 +85,9 @@ function PhoneScreen() {
   );
 
   return (
-    <div className="relative mx-auto w-full max-w-[22rem] rounded-[2.75rem] border-[8px] border-neutral-900 bg-background shadow-2xl shadow-black/20 dark:border-neutral-700">
+    <div className="relative mx-auto w-full max-w-[22rem] min-w-0 rounded-[2.25rem] border-[6px] sm:rounded-[2.75rem] sm:border-[8px] border-neutral-900 bg-background shadow-2xl shadow-black/20 dark:border-neutral-700">
       <div className="absolute top-2.5 left-1/2 h-5 w-20 -translate-x-1/2 rounded-full bg-neutral-900" />
-      <div className="flex h-[34rem] flex-col overflow-hidden rounded-[2.2rem] px-4 pt-12 pb-4">
+      <div className="flex h-[34rem] flex-col overflow-hidden rounded-[1.9rem] px-3 pt-12 sm:rounded-[2.2rem] sm:px-4 pb-4">
         <p className="font-heading text-lg font-semibold">
           Available campaigns
         </p>
@@ -95,7 +95,7 @@ function PhoneScreen() {
         <div
           role="tablist"
           aria-label="Campaign categories"
-          className="-mx-4 mt-4 flex shrink-0 gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none]"
+          className="-mx-3 mt-4 flex shrink-0 gap-1.5 overflow-x-auto px-3 pb-1 sm:-mx-4 sm:px-4 [scrollbar-width:none]"
         >
           {FILTERS.map((item) => (
             <button
@@ -169,8 +169,8 @@ function PhoneScreen() {
 export function CampaignBrowser() {
   return (
     <Section id="campaigns" className="border-t bg-muted/40">
-      <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
-        <div>
+      <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-20">
+        <div className="min-w-0">
           <SectionIntro
             eyebrow="Campaigns"
             title="Choose campaigns that fit your page."
@@ -182,7 +182,7 @@ export function CampaignBrowser() {
             </p>
           </Reveal>
         </div>
-        <Reveal delay={0.15}>
+        <Reveal delay={0.15} className="min-w-0">
           <PhoneScreen />
         </Reveal>
       </div>
