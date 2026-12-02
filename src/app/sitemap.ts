@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: env.siteUrl, changeFrequency: "weekly", priority: 1 },
-    { url: `${env.siteUrl}/for-business`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${env.siteUrl}/for-business`, changeFrequency: "monthly", priority: 1 },
     ...LEGAL_DOCUMENTS.map((document) => ({
       url: `${env.siteUrl}${document.href}`,
       lastModified: legalUpdated,
