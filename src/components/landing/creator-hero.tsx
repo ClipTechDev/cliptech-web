@@ -42,7 +42,7 @@ export function CreatorHero({
       <div className="mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[1.1fr_1fr]">
         <RevealGroup stagger={0.1}>
           <RevealItem>
-            <Eyebrow>For creators and page owners</Eyebrow>
+            <Eyebrow>For creators and video owners</Eyebrow>
           </RevealItem>
           <RevealItem>
             <h1 className="mt-5 font-heading text-[2.75rem] leading-[1.02] font-bold tracking-tight text-balance sm:text-6xl lg:text-[4.25rem]">

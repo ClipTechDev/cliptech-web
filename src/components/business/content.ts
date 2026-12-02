@@ -48,7 +48,7 @@ export const BUSINESS_FAQ = [
   {
     question: "Do you create the content?",
     answer:
-      "You provide raw footage or approved assets along with your guidelines. Page owners then cut and caption it in the format their audience already responds to, within the rules you set.",
+      "You provide raw footage or approved assets along with your guidelines. Video owners then cut and caption it in the format their audience already responds to, within the rules you set.",
   },
   {
     question: "What if the target views aren't delivered?",
