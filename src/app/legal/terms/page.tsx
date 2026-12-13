@@ -43,8 +43,8 @@ export default function TermsOfServicePage() {
 
       <LegalSection id="account" title="3. Your account">
         <LegalText>
-          There is no password. We create your account the first time you verify a
-          one-time code sent to your email, and that email address is your
+          There is no password. We create your account the first time you request
+          a one-time code for your email, and that email address is your
           identity on the service. Keep access to it secure: anyone who can read
           your email can sign in as you. Tell us immediately if you believe
           someone else has access.
@@ -75,7 +75,36 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="earnings" title="5. Earnings">
+      <LegalSection id="platforms" title="5. Connected platforms">
+        <LegalText>
+          To take part in campaigns you connect the social accounts you post
+          from. Your use of each platform remains subject to that platform&apos;s
+          own terms, and you must follow them when publishing campaign content.
+        </LegalText>
+        <LegalText>
+          {LEGAL.product} uses YouTube API Services. By connecting a YouTube
+          channel or otherwise using {LEGAL.product}&apos;s YouTube features, you
+          agree to be bound by the{" "}
+          <LegalLink href="https://www.youtube.com/t/terms">
+            YouTube Terms of Service
+          </LegalLink>
+          . Google&apos;s handling of your data is governed by the{" "}
+          <LegalLink href="https://policies.google.com/privacy">
+            Google Privacy Policy
+          </LegalLink>
+          , and how we handle the data we receive from YouTube is described in our{" "}
+          <LegalLink href="/legal/privacy#google-user-data">Privacy Policy</LegalLink>
+          . You can revoke our access at any time from Profile in the app or
+          through the{" "}
+          <LegalLink href="https://security.google.com/settings/security/permissions">
+            Google security settings page
+          </LegalLink>
+          ; submissions from a disconnected account may then be invalidated as
+          described in section 4.
+        </LegalText>
+      </LegalSection>
+
+      <LegalSection id="earnings" title="6. Earnings">
         <LegalText>
           Earnings accrue on <LegalTerm>payable views</LegalTerm> — the views we
           count as eligible for a campaign after applying its minimum view
@@ -95,7 +124,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="withdrawals" title="6. Withdrawals">
+      <LegalSection id="withdrawals" title="7. Withdrawals">
         <LegalText>
           You can request a withdrawal of your available balance to a payout
           method you have added. Requests are reviewed before they are paid, and
@@ -110,7 +139,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="conduct" title="7. Things you must not do">
+      <LegalSection id="conduct" title="8. Things you must not do">
         <LegalList>
           <LegalItem>
             Inflate views or engagement by any artificial means, including bots,
@@ -135,7 +164,7 @@ export default function TermsOfServicePage() {
         </LegalList>
       </LegalSection>
 
-      <LegalSection id="content" title="8. Your content">
+      <LegalSection id="content" title="9. Your content">
         <LegalText>
           You keep ownership of everything you post. By submitting a clip to a
           campaign you grant us and the advertiser a non-exclusive, worldwide,
@@ -146,7 +175,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="suspension" title="9. Suspension and termination">
+      <LegalSection id="suspension" title="10. Suspension and termination">
         <LegalText>
           We may suspend or terminate your account if you breach these terms or
           the Campaign Rules, or where we reasonably suspect fraud. Where we do,
@@ -155,7 +184,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="availability" title="10. Availability">
+      <LegalSection id="availability" title="11. Availability">
         <LegalText>
           The service is provided as it is, without warranties of any kind. We do
           not promise that it will be uninterrupted, that view tracking will be
@@ -164,7 +193,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="liability" title="11. Limitation of liability">
+      <LegalSection id="liability" title="12. Limitation of liability">
         <LegalText>
           To the extent the law allows, we are not liable for indirect or
           consequential loss, or for lost profits or lost opportunity. Our total
@@ -174,7 +203,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="changes" title="12. Changes to these terms">
+      <LegalSection id="changes" title="13. Changes to these terms">
         <LegalText>
           We may update these terms. We will change the effective date above, and
           for material changes we will tell you in the app or by email before they
@@ -183,7 +212,7 @@ export default function TermsOfServicePage() {
         </LegalText>
       </LegalSection>
 
-      <LegalSection id="law" title="13. Governing law">
+      <LegalSection id="law" title="14. Governing law">
         <LegalText>
           These terms are governed by the laws of {LEGAL.governingLaw}, and the
           courts of {LEGAL.governingLaw} have exclusive jurisdiction over any

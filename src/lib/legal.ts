@@ -28,7 +28,7 @@ export const LEGAL = {
    * Shown on every document, and the date a creator is agreeing to a version
    * from. Bump it whenever the text below materially changes.
    */
-  effectiveDate: "3 September 2026",
+  effectiveDate: "13 December 2026",
 } as const;
 
 export const LEGAL_DOCUMENTS = [
